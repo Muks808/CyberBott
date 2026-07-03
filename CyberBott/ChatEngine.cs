@@ -13,7 +13,7 @@ namespace CyberBott
         private List<string> activityLog = new List<string>();
 
         // Part 3: Database Connection
-        private string connectionString = "server=localhost;user=root;password=YOUR_MYSQL_PASSWORD;database=cyberbot_db;";
+        private string connectionString = "server=localhost;user=root;password=MUKONA@05;database=cyberbott_db;";
 
         private readonly Random rng = new Random();
         private string lastTopic = "";

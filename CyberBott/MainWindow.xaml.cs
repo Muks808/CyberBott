@@ -11,7 +11,7 @@ namespace CyberBott
     public partial class MainWindow : Window
     {
         private CyberBott.ChatEngine engine = new CyberBott.ChatEngine();
-        private string connectionString = "server=localhost;user=root;password=YOUR_MYSQL_PASSWORD;database=cyberbot_db;";
+        private string connectionString = "server=localhost;user=root;password=MUKONA@05;database=cyberbott_db;";
 
         // Quiz Variables (Task 2)
         private int currentQuestionIndex = 0;
